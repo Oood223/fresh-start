@@ -1,0 +1,35 @@
+# OS generated
+.DS_Store
+.Trash
+
+# Editor and IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+
+# Python
+__pycache__/
+*[.]pyc
+venv/
+.env
+
+# Build output
+build/
+dist/
+**/out/
+
+# Local config
+.env.local
+*.log
+
+# Android
+*.apk,
+*.aab,
+*[.]class,
+local.properties
